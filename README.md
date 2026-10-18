@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>Hi 👋, I'm **Dhanashri**  <br>🎓 Final-year Computer Engineering student  <br>🚀 Building an **AI Thumbnail Generator** using the **MERN stack**  <br>🤖 Interested in **AI-powered web applications**  <br>📊 Exploring **Data Analytics** using SQL & Python  <br>🌱 Currently learning **Node.js, Next.js, MongoDB, AWS**  <br>🤝 Open to **internships, collaborations & learning-focused projects**
+<br>Hi 👋, I'm **Dhanashri**  <br>🎓 Computer Engineering graduate  <br> 🤖 Interested in **AI-powered web applications**  <br>📊 Exploring **Data Analytics** using SQL & Python  <br>🌱 Currently learning **Node.js, Next.js, MongoDB, AWS**  <br>🤝 Open to **internships, collaborations & learning-focused projects**
 
 
 ## 🌐 Socials:
